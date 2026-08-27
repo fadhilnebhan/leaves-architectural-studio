@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Georgia", "Cormorant Garamond", serif;
+  --font-display: "Cinzel", "Georgia", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --color-ivory: #fdfbf7;
+  --color-ivory-light: #ffffff;
+  --color-ivory-dark: #f5f2eb;
+  --color-stone-sand: #e5e2dc;
+  --color-charcoal: #1a1a1a;
+  --color-charcoal-light: #2c2c2c;
+  --color-charcoal-muted: #666666;
+  --color-earth-muted: #8c827a;
+  --color-earth-terracotta: #a8654b;
+  --color-earth-ochre: #c48b4b;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #fdfbf7;
+    color: #1a1a1a;
+    scroll-behavior: smooth;
+  }
+
+  ::selection {
+    background-color: #1a1a1a;
+    color: #fdfbf7;
+  }
+}
+
+/* Custom editorial architectural typography helpers */
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-serif-luxury {
+  font-family: var(--font-serif);
+}
+
+/* Subtle image reveal zoom helper */
+.img-editorial-zoom {
+  transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1), filter 0.8s ease;
+}
+
+.group:hover .img-editorial-zoom {
+  transform: scale(1.04);
+}
+
+/* Hide scrollbar for clean horizontal chips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

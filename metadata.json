@@ -1,0 +1,6 @@
+{
+  "name": "Leaves Architectural Studio",
+  "description": "Premium architecture and spatial design studio based in Thrissur, Kerala. Thoughtful spaces, tropical modernism, and timeless design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
